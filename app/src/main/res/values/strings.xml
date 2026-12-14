@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SakuKu</string>
+
+    <string-array name="transaction_types">
+        <item>Pemasukan</item>
+        <item>Pengeluaran</item>
+    </string-array>
+
+    <string-array name="transaction_filters">
+        <item>Semua Transaksi</item>
+        <item>Pemasukan</item>
+        <item>Pengeluaran</item>
+    </string-array>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="10dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvTransactionTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Uang Saku Bulanan"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#263A30"/>
+
+    <TextView
+        android:id="@+id/tvTransactionType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pemasukan"
+        android:textSize="13sp"
+        android:textColor="#16845B"
+        android:layout_marginTop="5dp"/>
+
+    <TextView
+        android:id="@+id/tvTransactionAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rp1.000.000"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#16845B"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvTransactionDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="13 Desember 2026"
+        android:textSize="12sp"
+        android:textColor="#7B8980"
+        android:layout_marginTop="5dp"/>
+
+</LinearLayout>

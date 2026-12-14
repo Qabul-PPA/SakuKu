@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Transaksi Tabungan"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#16845B"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Transaksi"
+            android:textStyle="bold"
+            android:textColor="#263A30"/>
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contoh: Menabung bulanan"
+            android:padding="12dp"
+            android:inputType="textCapSentences"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nominal (Rupiah)"
+            android:textStyle="bold"
+            android:textColor="#263A30"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etAmount"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contoh: 100000"
+            android:inputType="number"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jenis Transaksi"
+            android:textStyle="bold"
+            android:textColor="#263A30"
+            android:layout_marginTop="20dp"/>
+
+        <Spinner
+            android:id="@+id/spType"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:entries="@array/transaction_types"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SIMPAN TRANSAKSI"
+            android:backgroundTint="#16845B"
+            android:layout_marginTop="35dp"/>
+
+    </LinearLayout>
+</ScrollView>
